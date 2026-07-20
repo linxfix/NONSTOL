@@ -1,0 +1,4 @@
+C:\Users\Malin\OneDrive\Рабочий стол\NONSTOL\obj\Debug\net6.0-windows\DisableVirtualDesktopHotkeys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Malin\OneDrive\Рабочий стол\NONSTOL\obj\Debug\net6.0-windows\DisableVirtualDesktopHotkeys.AssemblyInfoInputs.cache
+C:\Users\Malin\OneDrive\Рабочий стол\NONSTOL\obj\Debug\net6.0-windows\DisableVirtualDesktopHotkeys.AssemblyInfo.cs
+C:\Users\Malin\OneDrive\Рабочий стол\NONSTOL\obj\Debug\net6.0-windows\DisableVirtualDesktopHotkeys.csproj.CoreCompileInputs.cache
